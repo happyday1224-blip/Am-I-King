@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "apps-in-toss": {
+      "type": "stdio",
+      "command": "ax",
+      "args": [
+        "mcp",
+        "start"
+      ],
+      "env": {}
+    }
+  }
+}
